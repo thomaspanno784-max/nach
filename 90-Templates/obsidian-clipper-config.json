@@ -1,0 +1,7 @@
+﻿{
+  "title": "Research Capture",
+  "format": "markdown",
+  "template": "---\ntype: research-capture\ntitle: \"{{title}}\"\nsource: \"{{url}}\"\nauthor: \"{{author}}\"\ndate_captured: \"{{date}}\"\nstatus: raw\ntags: [inbox/raw]\n---\n\n# {{title}}\n\n**Source**: {{url}}  \n**Author**: {{author}}  \n**Captured**: {{date}}\n\n## Content\n\n{{content}}\n\n## Initial Thoughts\n\n- \n\n## Related Topics\n\n- ",
+  "folder": "00-Inbox/Downloaded",
+  "attachmentFolder": "00-Inbox/Attachments"
+}

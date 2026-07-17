@@ -1,0 +1,25 @@
+﻿# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Agent configs (keep Claude config for AI agents)
+.claude/
+.claudian/
+
+# Temp
+*.tmp
