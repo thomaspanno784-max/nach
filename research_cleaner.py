@@ -162,6 +162,24 @@ def format_lists(content: str) -> str:
     return '\\n'.join(formatted)
 
 
+def auto_topic_hub_links(categories: list) -> list:
+    \"\"\"Generate topic hub [[links]] based on categories.\"\"\"
+    hub_map = {
+        'AI': 'AI Hub',
+        'Programming': 'Programming Hub',
+        'Cognitive-Science': 'Mind Hub',
+        'Content-Creation': 'Content Creation Hub',
+        'Crypto': 'Crypto Hub',
+        'US-Stocks': 'Stock Hub',
+    }
+    links = set()
+    for cat in categories:
+        for key, hub in hub_map.items():
+            if key in cat:
+                links.add(f'[[{hub}]]')
+    return list(links)
+
+
 def clean_content(input_path: str, output_dir: str) -> dict:
     \"\"\"Main cleaning function.\"\"\"
     with open(input_path, 'r', encoding='utf-8') as f:
