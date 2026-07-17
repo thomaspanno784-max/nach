@@ -1,4 +1,4 @@
-﻿# Best Practices
+# Best Practices
 
 > Established patterns that work well.
 

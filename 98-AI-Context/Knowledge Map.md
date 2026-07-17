@@ -4,26 +4,30 @@
 
 ## Main Domains
 `
-AI ───────────── Programming
-  │                  │
-  │    Cognitive     │
-  └──── Science ─────┘
-         │
-    Content Creation
-         │
-    Business / Crypto / Finance
+    心理学/情绪 (精通) ───── AI工具 (日常使用)
+          │                        │
+          │              Computer Science (学习中)
+          │                        │
+    内容创作 (筹备中) ──── 游戏体验 (熟练)
 `
 
 ## Cross-links
-- **AI + Programming**: LLM development, agent frameworks
-- **AI + Cognitive Science**: Intelligence, consciousness, cognition
-- **Programming + Content**: Technical writing, tutorials
-- **Cognitive Science + Content**: Storytelling, psychology of engagement
-- **All + Business**: Monetization, product strategy
+- **心理学 + AI**: AI辅助心理自愈，人脑神经重塑训练
+- **心理学 + 游戏**: 心流体验，游戏设计心理学
+- **AI + CS**: 专业学习方向
+- **心理学 + 内容**: 心理洞察 → 内容创作素材
+- **个人经历 + 所有**: 发展记录是整个知识库的叙事基线
 
 ## Current Depth
-- AI: ⬛⬛⬜⬜⬜ (Building)
-- Programming: ⬛⬛⬜⬜⬜ (Learning)
-- Cognitive Science: ⬛⬛⬛⬜⬜ (Personal experience + study)
-- Content Creation: ⬛⬜⬜⬜⬜ (Exploring)
-- Business: ⬛⬜⬜⬜⬜ (Early)
+- 心理学/情绪洞察: ⬛⬛⬛⬛⬜ (精通，体验派)
+- AI工具使用: ⬛⬛⬛⬜⬜ (日常深度使用)
+- 计算机科学: ⬛⬜⬜⬜⬜ (大一起步)
+- 游戏体验: ⬛⬛⬛⬜⬜ (熟练)
+- 内容创作: ⬛⬜⬜⬜⬜ (筹备期)
+- 商业模式: ⬛⬜⬜⬜⬜ (有想法，无实践)
+
+## Cross-cutting Themes
+- **从江西到济南**: 地理迁移带来的心理和文化适应
+- **从高中创伤到大学重生**: 完整的成长弧线
+- **AI对话作为心理工具**: 前沿的自我探索方式
+- **善良与边界的平衡**: 核心人生课题

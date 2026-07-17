@@ -3,21 +3,39 @@
 > Core identity and background for AI agents.
 
 ## Basic Info
-- **Role**: CS Student / Knowledge Creator
-- **Interests**: AI, Programming, Cognitive Science, Content Creation
-- **Stage**: Building AI-native knowledge base
-- **Location**: China (studying away from home)
+- **称呼**: 阿杰
+- **性别**: 男
+- **出生日期**: 2007-03-12
+- **年龄**: 19
+- **所在城市**: 济南
+- **籍贯**: 江西，小农村
+- **学历 / 专业**: 大一，计算机科学与技术
+- **当前身份**: 学生
+- **MBTI**: ENFJ
+- **一句话介绍**: 无敌开朗乐观，性情中人，双鱼天蝎狮子阳光内耗。
 
 ## Personality
-- Highly introspective and self-aware
-- Deep thinker, philosophical inclination
-- Sensitive and empathetic
-- Strategic mindset
-- Values authenticity and genuine connection
+- **性格类型**: 中性多变 — 双鱼天蝎狮子混合体
+- **工作风格**: 随性中带着深思熟虑，想干就干
+- **沟通偏好**: 直接也委婉，看场合切换
+- **三个优点**: 善良，透彻，单纯
+- **三个缺点**: 善良，透彻，单纯
+
+> 三个优点同时是三个缺点——这是一个很有意思的自我认知。
+
+## Interests
+- **核心兴趣**: 社交，探索，新鲜，思考，人生，意义，热情
+- **爱好**: 游戏，旅行，运动，投射生活
+- **特别特长**: 心理学
+- **喜欢的内容**: 心理学、人生意义相关的深度内容
+
+## Personality Analysis
+ENFJ 型人格 + 双鱼天蝎狮子的混合特质 = 一个既有理想主义感召力、又有深邃洞察力、还有行动热情的人。开朗乐观的外在，和深刻内省的内在，共同构成了阿杰的独特气质。
 
 ## Current Journey
-- Personal growth and self-discovery
-- Building discipline and focus
-- Developing content creation skills
-- Understanding cognitive patterns (OCD management)
-- Finding balance between sensitivity and effectiveness
+- 大一计算机专业新生，离开家乡到济南求学
+- 正在经历从"离开好朋友和家乡"到"建立新生活"的过渡期
+- 对心理学和人类意识有天然的好奇与天赋
+- 享受社交、探索、新鲜事物带来的刺激
+- 喜欢"想透某些事物"带来的豁然开朗感
+- 正在摸索"学习，玩耍，社交，沉淀"的平衡

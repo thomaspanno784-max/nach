@@ -3,17 +3,26 @@
 > How to position content across different platforms.
 
 ## Core Identity
-A young creator exploring AI, programming, and the mind — 
-sharing the journey with authenticity and depth.
+一个19岁的计算机大一学生，以心理学天赋和深刻的自我觉察为底色，
+分享从江西小农村到济南求学的成长故事。
 
 ## Differentiation
-- Not just tech tutorials
-- Blend of technical depth + personal insight
-- AI-native workflow perspective
-- Real growth journey narrative
+- **年龄优势**: 19岁，大一，能跟同龄人共鸣
+- **心理学天赋**: 不是科班出身，是体验派——更接地气
+- **AI原住民**: 从第一天就在用AI辅助自我探索
+- **真实故事**: 从"想把自己变得自私功利"到"成为一个有情怀有担当的人"——完整的成长弧线
+
+## Persona Contrast
+- 开朗乐观（外在） X 深邃内省（内在）
+- 善良单纯（特质） X 透彻见骨（能力）
+- 随性洒脱（行为） X 深思熟虑（思维）
 
 ## Target Audience
-- CS students and young developers
-- AI enthusiasts
-- Self-improvement seekers
-- People interested in cognitive science
+- 大学生群体，尤其是远离家乡求学的年轻人
+- 对心理学、自我成长感兴趣的年轻人
+- AI使用者，探索用AI进行自我对话的人
+- 经历过或正在经历心理困境的年轻人
+
+## Unique Value
+阿杰不是心理专家，是一个正在经历这一切的人。
+这种"第一人称"的真实感，比任何专家讲解都更有穿透力。
