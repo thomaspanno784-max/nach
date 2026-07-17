@@ -1,4 +1,4 @@
-﻿---
+---
 type: source
 created: {{date}}
 url: {{url}}

@@ -1,4 +1,4 @@
-﻿# Mind Hub
+# Mind Hub
 
 > Study of mind, consciousness, and cognitive science.
 

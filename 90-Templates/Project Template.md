@@ -1,4 +1,4 @@
-﻿---
+---
 type: project
 status: active
 started: {{date}}

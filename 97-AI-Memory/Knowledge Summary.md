@@ -1,4 +1,4 @@
-﻿# Knowledge Summary
+# Knowledge Summary
 
 > High-level summary of current knowledge state.
 

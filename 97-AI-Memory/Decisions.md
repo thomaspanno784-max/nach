@@ -1,4 +1,4 @@
-﻿# Decisions
+# Decisions
 
 > Key decisions made during knowledge base development.
 

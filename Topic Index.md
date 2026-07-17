@@ -1,4 +1,4 @@
-﻿# Topic Index
+# Topic Index
 
 > Central index for all topic hubs in this knowledge base.
 > Use [[Topic Hub Template]] to create new hubs.

@@ -1,4 +1,4 @@
-﻿# Content Strategy
+# Content Strategy
 
 > Overall content direction and planning.
 

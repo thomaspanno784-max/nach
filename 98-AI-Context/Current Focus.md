@@ -1,4 +1,4 @@
-﻿# Current Focus
+# Current Focus
 
 > What the AI should prioritize.
 

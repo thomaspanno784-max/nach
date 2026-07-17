@@ -1,4 +1,4 @@
-﻿# Current Trends
+# Current Trends
 
 > Important trends worth tracking.
 

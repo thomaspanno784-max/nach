@@ -1,4 +1,4 @@
-﻿# TODO
+# TODO
 
 > Current tasks and priorities for the AI agent.
 

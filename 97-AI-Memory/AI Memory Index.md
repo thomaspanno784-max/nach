@@ -1,4 +1,4 @@
-﻿# AI Memory Index
+# AI Memory Index
 
 > This is the long-term memory of the AI agent.
 > Only save what matters: patterns, decisions, workflows, lessons.

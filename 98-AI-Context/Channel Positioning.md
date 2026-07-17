@@ -1,4 +1,4 @@
-﻿# Channel Positioning
+# Channel Positioning
 
 > How to position content across different platforms.
 

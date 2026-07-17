@@ -1,4 +1,4 @@
-﻿# Workflow Hub
+# Workflow Hub
 
 > Study of AI-powered workflows and automation.
 

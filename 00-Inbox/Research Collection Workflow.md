@@ -1,4 +1,4 @@
-﻿# Research Collection Workflow
+# Research Collection Workflow
 
 ## Pipeline
 `

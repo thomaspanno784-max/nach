@@ -1,4 +1,4 @@
-﻿# Platform Strategy
+# Platform Strategy
 
 > Content distribution approach per platform.
 

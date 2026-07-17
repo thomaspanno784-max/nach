@@ -1,4 +1,4 @@
-﻿# Lessons Learned
+# Lessons Learned
 
 > Mistakes and insights worth remembering.
 

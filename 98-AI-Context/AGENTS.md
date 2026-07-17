@@ -1,4 +1,4 @@
-﻿# AGENTS
+# AGENTS
 
 > Multi-agent coordination configuration.
 

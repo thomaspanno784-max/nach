@@ -1,4 +1,4 @@
-﻿# AI Hub
+# AI Hub
 
 > Central hub for all AI-related research and notes.
 

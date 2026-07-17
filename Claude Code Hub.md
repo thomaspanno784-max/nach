@@ -1,4 +1,4 @@
-﻿# Claude Code Hub
+# Claude Code Hub
 
 > Everything related to Claude Code AI agent.
 

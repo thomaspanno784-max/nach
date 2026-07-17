@@ -1,4 +1,4 @@
-﻿# Prompt Rules
+# Prompt Rules
 
 > Rules for prompting AI agents in this knowledge base.
 

@@ -1,4 +1,4 @@
-﻿# User Preferences
+# User Preferences
 
 > Personal preferences and working styles.
 

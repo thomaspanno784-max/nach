@@ -1,4 +1,4 @@
-﻿# Successful Projects
+# Successful Projects
 
 > Completed projects and their outcomes.
 

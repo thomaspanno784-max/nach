@@ -1,4 +1,4 @@
-﻿# Programming Hub
+# Programming Hub
 
 > Central hub for programming-related research.
 

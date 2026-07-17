@@ -1,4 +1,4 @@
-﻿# Prompt Hub
+# Prompt Hub
 
 > Collection and study of effective prompts.
 

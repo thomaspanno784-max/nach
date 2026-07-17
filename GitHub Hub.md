@@ -1,4 +1,4 @@
-﻿# GitHub Hub
+# GitHub Hub
 
 > Everything about using GitHub for version control and collaboration.
 

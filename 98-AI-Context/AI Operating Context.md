@@ -1,4 +1,4 @@
-﻿# AI Operating Context
+# AI Operating Context
 
 > System prompt for AI agents working in this vault.
 

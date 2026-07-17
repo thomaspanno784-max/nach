@@ -1,4 +1,4 @@
-﻿# Content Creation Hub
+# Content Creation Hub
 
 > All about content creation, writing, and publishing.
 

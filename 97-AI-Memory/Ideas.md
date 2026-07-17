@@ -1,4 +1,4 @@
-﻿# Ideas
+# Ideas
 
 > Creative sparks and project ideas.
 

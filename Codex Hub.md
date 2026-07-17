@@ -1,4 +1,4 @@
-﻿# Codex Hub
+# Codex Hub
 
 > Everything related to Codex AI agent.
 

@@ -1,4 +1,4 @@
-﻿# Knowledge Map
+# Knowledge Map
 
 > The relationship between all knowledge areas.
 

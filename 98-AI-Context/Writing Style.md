@@ -1,4 +1,4 @@
-﻿# Writing Style
+# Writing Style
 
 > Voice and tone guidelines for AI-generated content.
 

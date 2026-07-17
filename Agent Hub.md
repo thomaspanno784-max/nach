@@ -1,4 +1,4 @@
-﻿# Agent Hub
+# Agent Hub
 
 > Study of AI agent architectures and implementations.
 

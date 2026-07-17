@@ -1,4 +1,4 @@
-﻿---
+---
 type: content-brief
 status: draft
 platform: {{platform}}

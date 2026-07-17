@@ -1,4 +1,4 @@
-﻿# Future Ideas
+# Future Ideas
 
 > Long-term aspirations and big ideas.
 

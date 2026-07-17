@@ -1,4 +1,4 @@
-﻿# About Me
+# About Me
 
 > Core identity and background for AI agents.
 

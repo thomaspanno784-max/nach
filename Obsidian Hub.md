@@ -1,4 +1,4 @@
-﻿# Obsidian Hub
+# Obsidian Hub
 
 > Everything about using Obsidian as a knowledge management tool.
 

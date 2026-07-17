@@ -1,4 +1,4 @@
-﻿# Topic Hub Template
+# Topic Hub Template
 
 > Use this template to create a new topic hub.
 > A topic hub collects notes from multiple research categories under one theme.

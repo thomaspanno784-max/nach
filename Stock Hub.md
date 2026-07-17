@@ -1,4 +1,4 @@
-﻿# Stock Hub
+# Stock Hub
 
 > US stock market research and portfolio analysis.
 
